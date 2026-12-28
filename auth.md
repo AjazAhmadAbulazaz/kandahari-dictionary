@@ -1,15 +1,26 @@
-# Auth.md
 
-The Kandahari Pashto Dictionary is public and read-only.
+# auth.md
 
-No registration, login, password, API key, or OAuth is required.
+## Agent audience
+AI agents, researchers, and developers.
 
-API: https://dictionary.abulazaz.com/api/dictionary
+## Registration
+Not required. This is a public read-only service.
 
-Documentation: https://dictionary.abulazaz.com/api/docs
+## Supported methods
+Anonymous public access via HTTP GET.
 
-License: CC BY 4.0
+## Credentials
+No credentials, API keys, passwords, or OAuth tokens are required.
 
-Creator: Ajaz Ahmad Abulazaz Ishaqzai
+## API endpoint
+https://dictionary.abulazaz.com/api/dictionary
 
-DOI: 10.5281/zenodo.25703650
+## Creator
+Ajaz Ahmad Abulazaz Ishaqzai
+
+## License
+CC BY 4.0
+
+## DOI
+10.5281/zenodo.25703650
