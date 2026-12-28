@@ -1,4 +1,4 @@
-# Authentication
+# Auth.md
 
 The Kandahari Pashto Dictionary is public and read-only.
 
