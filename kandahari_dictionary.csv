@@ -1,0 +1,610 @@
+﻿id,text,category
+1,دا کار,dictionary_phrase
+2,او چای,dictionary_phrase
+3,او ډوډۍ,dictionary_phrase
+4,احمد خاکسار نه دی,dictionary_phrase
+5,د لحاظ,dictionary_phrase
+6,ژر تر ژره,dictionary_phrase
+7,لا لنده,dictionary_phrase
+8,ښوروا,dictionary_phrase
+9,مالګه واچوه,dictionary_phrase
+10,پر خپله لار,dictionary_phrase
+11,ږرۍ مي ماته سوه,dictionary_phrase
+12,سړی څه نه ګوري,dictionary_phrase
+13,هغه څه نه ګوري,dictionary_phrase
+14,ته څه نه ګورې,dictionary_phrase
+15,ته څه ګورې,dictionary_phrase
+16,خبري وسوې,dictionary_phrase
+17,چاري سوي دي,dictionary_phrase
+18,بخښنه غوښتل,dictionary_phrase
+19,د دې دپاره,dictionary_phrase
+20,کښته یې کښېږده,dictionary_phrase
+21,د هري یا,dictionary_phrase
+22,د هري پاڼي,dictionary_phrase
+23,د دې برخي,dictionary_phrase
+24,د نوم لیکني,dictionary_phrase
+25,د کتني,dictionary_phrase
+26,د ازمویني,dictionary_phrase
+27,د زده کړي,dictionary_phrase
+28,د ژبي,dictionary_phrase
+29,د خوني,dictionary_phrase
+30,د ستونزي,dictionary_phrase
+31,د پرېکړي,dictionary_phrase
+32,د اوونۍ,dictionary_phrase
+33,قلم دي زما سره,dictionary_phrase
+34,قلم دي هم دلته,dictionary_phrase
+35,دا ولي,dictionary_phrase
+36,ولي راغلې,dictionary_phrase
+37,تاسو ولي,dictionary_phrase
+38,د غوښتني تایید,dictionary_phrase
+39,د ویناوو سرچنې,dictionary_phrase
+40,د ارزوني بهېر,dictionary_phrase
+41,د بلني کارټ,dictionary_phrase
+42,د ارزوني ځواب,dictionary_phrase
+43,ستا کار,dictionary_phrase
+44,خبر وي,dictionary_phrase
+45,کښته راسه,dictionary_phrase
+46,کښته کېدل,dictionary_phrase
+47,کښته کېږه,dictionary_phrase
+48,کښته ولاړم,dictionary_phrase
+49,کښته ولاړل,dictionary_phrase
+50,کښته کړه,dictionary_phrase
+51,کښته کړئ,dictionary_phrase
+52,کښته راوړه,dictionary_phrase
+53,کښته روان دی,dictionary_phrase
+54,کښته ناست دی,dictionary_phrase
+55,دلته کښېنه,dictionary_phrase
+56,هلته کښېنه,dictionary_phrase
+57,نژدې کښېنه,dictionary_phrase
+58,زما تر څنګ کښېنه,dictionary_phrase
+59,پر څوکۍ کښېنه,dictionary_phrase
+60,پر څوکۍ کښېنئ,dictionary_phrase
+61,راسئ کښېنو,dictionary_phrase
+62,مخامخ کښېنه,dictionary_phrase
+63,زامن کښېناستل,dictionary_phrase
+64,ورسره کښېناستم,dictionary_phrase
+65,پر مېز کښېږده,dictionary_phrase
+66,پر مېز کښېښود,dictionary_phrase
+67,بېرته کښېږده,dictionary_phrase
+68,هلته یې کښېږده,dictionary_phrase
+69,نژدې دی,dictionary_phrase
+70,نژدې ده,dictionary_phrase
+71,نژدې لاري,dictionary_phrase
+72,نژدې ملګری,dictionary_phrase
+73,لږ غوندي,dictionary_phrase
+74,د پرون ورځي,dictionary_phrase
+75,د نن ورځي,dictionary_phrase
+76,د سبا ورځي,dictionary_phrase
+77,د ورځي نوم,dictionary_phrase
+78,د اړیکي شمېره,dictionary_phrase
+79,د اړیکي پته,dictionary_phrase
+80,د غونډي ځای,dictionary_phrase
+81,د غونډي وخت,dictionary_phrase
+82,د غونډي پایله,dictionary_phrase
+83,د ناستي ځای,dictionary_phrase
+84,د ناستي وخت,dictionary_phrase
+85,د ناستي نېټه,dictionary_phrase
+86,د همکارۍ لاري,dictionary_phrase
+87,د بلني مکتوب,dictionary_phrase
+88,د فورمې ډکول,dictionary_phrase
+89,د غوښتني لیک,dictionary_phrase
+90,د غوښتني شمېره,dictionary_phrase
+91,د غوښتني حالت,dictionary_phrase
+92,د پوښتني جواب,dictionary_phrase
+93,د پوښتني ځای,dictionary_phrase
+94,د وینا برخي,dictionary_phrase
+95,د روزني مرکز,dictionary_phrase
+96,د روزني کورس,dictionary_phrase
+97,د سپارني نېټه,dictionary_phrase
+98,د پاڼي پته,dictionary_phrase
+99,د پاڼي سرلیک,dictionary_phrase
+100,د پاڼي کښته,dictionary_phrase
+101,د لیکني برخه,dictionary_phrase
+102,د لیکني بڼه,dictionary_phrase
+103,د لیکني تېروتنه,dictionary_phrase
+104,د سموني تڼۍ,dictionary_phrase
+105,د سموني بېلګه,dictionary_phrase
+106,د کلمې معنا,dictionary_phrase
+107,د سموني پایله,dictionary_phrase
+108,د نندارې لاري,dictionary_phrase
+109,د نندارتون جوړوني چاري,dictionary_phrase
+110,د پروژې د څارني راپور,dictionary_phrase
+111,د پلټني پایله,dictionary_phrase
+112,د ازمایښت لاري,dictionary_phrase
+113,د ستایني لیک,dictionary_phrase
+114,د شمېرني پاڼه,dictionary_phrase
+115,د کاروني لارښود,dictionary_phrase
+116,د جوړوني وخت,dictionary_phrase
+117,د ساتني ځای,dictionary_phrase
+118,د ننداري ځای,dictionary_phrase
+119,د ننداري وخت,dictionary_phrase
+120,د ننداري ټکټ,dictionary_phrase
+121,د ننداري لپاره,dictionary_phrase
+122,د ننداري تالار,dictionary_phrase
+123,د ننداري ورځ,dictionary_phrase
+124,د ننداري لارښود,dictionary_phrase
+125,د ننداري انځور,dictionary_phrase
+126,د ننداري پوښتني,dictionary_phrase
+127,د ننداري بلنه,dictionary_phrase
+128,د څېړني پیل,dictionary_phrase
+129,د څېړني پای,dictionary_phrase
+130,د څېړني ځای,dictionary_phrase
+131,د څېړني وخت,dictionary_phrase
+132,د څېړني پایله,dictionary_phrase
+133,د څېړني راپور,dictionary_phrase
+134,د څېړني تګلاره,dictionary_phrase
+135,د څېړني موضوع,dictionary_phrase
+136,د څېړني پوښتنه,dictionary_phrase
+137,د څېړني لګښت,dictionary_phrase
+138,د څارني جدول,dictionary_phrase
+139,د څارني لارښود,dictionary_phrase
+140,د څارني وخت,dictionary_phrase
+141,د څارني موخه,dictionary_phrase
+142,د څارني راپور,dictionary_phrase
+143,د څارني برخه,dictionary_phrase
+144,د څارني مسؤل,dictionary_phrase
+145,د څارني پایله,dictionary_phrase
+146,د څارني شرایط,dictionary_phrase
+147,د څارني مهالویش,dictionary_phrase
+148,د همکارۍ لارښووني,dictionary_phrase
+149,د همکارۍ کړنلاري,dictionary_phrase
+150,د همکارۍ بېلګي,dictionary_phrase
+151,د همکارۍ تګلاري,dictionary_phrase
+152,د همکارۍ پایلي,dictionary_phrase
+153,د همکارۍ مسؤلي ادارې,dictionary_phrase
+154,د همکارۍ ګډي چاري,dictionary_phrase
+155,د همکارۍ اړیکي,dictionary_phrase
+156,د همکارۍ ستونزي,dictionary_phrase
+157,د همکارۍ غوښتني,dictionary_phrase
+158,د ښووني مرکز,dictionary_phrase
+159,د ښووني طریقه,dictionary_phrase
+160,د ښووني پړاو,dictionary_phrase
+161,د ښووني پلان,dictionary_phrase
+162,د ښووني وخت,dictionary_phrase
+163,د ښووني ژبه,dictionary_phrase
+164,د ښووني مسؤل,dictionary_phrase
+165,د ښووني ټولګی,dictionary_phrase
+166,د ښووني کچه,dictionary_phrase
+167,د ښووني بهېر,dictionary_phrase
+168,د زده کړي کورس,dictionary_phrase
+169,د زده کړي موخه,dictionary_phrase
+170,د زده کړي وخت,dictionary_phrase
+171,د زده کړي مرکز,dictionary_phrase
+172,د زده کړي کچه,dictionary_phrase
+173,د زده کړي کلونه,dictionary_phrase
+174,د زده کړي ازموینه,dictionary_phrase
+175,د زده کړي مرسته,dictionary_phrase
+176,د زده کړي پړاو,dictionary_phrase
+177,د زده کړي لارښود,dictionary_phrase
+178,د لیکني ځای,dictionary_phrase
+179,د لیکني وخت,dictionary_phrase
+180,د لیکني پیل,dictionary_phrase
+181,د لیکني پای,dictionary_phrase
+182,د لیکني موخه,dictionary_phrase
+183,د لیکني اصل,dictionary_phrase
+184,د لیکني تمرین,dictionary_phrase
+185,د لیکني لارښود,dictionary_phrase
+186,د لیکني اندازه,dictionary_phrase
+187,د لیکني کیفیت,dictionary_phrase
+188,د ژباړي بهېر,dictionary_phrase
+189,د ژباړي شرایط,dictionary_phrase
+190,د ژباړي بیه,dictionary_phrase
+191,د ژباړي وخت,dictionary_phrase
+192,د ژباړي تګلاره,dictionary_phrase
+193,د ژباړي پایله,dictionary_phrase
+194,د ژباړي لارښود,dictionary_phrase
+195,د ژباړي فورمه,dictionary_phrase
+196,د ژباړي کچه,dictionary_phrase
+197,د ژباړي مرکز,dictionary_phrase
+198,د ویناوو پیل,dictionary_phrase
+199,د ویناوو پایلي,dictionary_phrase
+200,د ویناوو برخي,dictionary_phrase
+201,د ویناوو تګلاري,dictionary_phrase
+202,د ویناوو لاري,dictionary_phrase
+203,د ویناوو لارښووني,dictionary_phrase
+204,د ویناوو ژباړي,dictionary_phrase
+205,د ویناوو څېړني,dictionary_phrase
+206,د ویناوو څارني,dictionary_phrase
+207,د بلني لیک,dictionary_phrase
+208,د بلني متن,dictionary_phrase
+209,د بلني وخت,dictionary_phrase
+210,د بلني پته,dictionary_phrase
+211,د بلني شرایط,dictionary_phrase
+212,د بلني جواب,dictionary_phrase
+213,د بلني استول,dictionary_phrase
+214,د بلني ترلاسه کول,dictionary_phrase
+215,د بلني شمېره,dictionary_phrase
+216,د سپارني ځای,dictionary_phrase
+217,د سپارني وخت,dictionary_phrase
+218,د سپارني لپاره,dictionary_phrase
+219,د سپارني لارښود,dictionary_phrase
+220,د سپارني شرایط,dictionary_phrase
+221,د سپارني رسید,dictionary_phrase
+222,د سپارني لار,dictionary_phrase
+223,د سپارني پړاو,dictionary_phrase
+224,د سپارني اجازه,dictionary_phrase
+225,د سپارني معلومات,dictionary_phrase
+226,د پخلایني غونډه,dictionary_phrase
+227,د پخلایني ترتیب,dictionary_phrase
+228,د پخلایني مهال,dictionary_phrase
+229,د پخلایني سند,dictionary_phrase
+230,د پخلایني لاره,dictionary_phrase
+231,د پخلایني تګلاره,dictionary_phrase
+232,د پخلایني هوکړه,dictionary_phrase
+233,د پخلایني هڅه,dictionary_phrase
+234,د پخلایني وړاندیز,dictionary_phrase
+235,د پخلایني بهېر,dictionary_phrase
+236,د روزني مهالویش,dictionary_phrase
+237,د روزني خونه,dictionary_phrase
+238,د روزني موضوع,dictionary_phrase
+239,د روزني موده,dictionary_phrase
+240,د روزني پروګرام,dictionary_phrase
+241,د روزني بهېر,dictionary_phrase
+242,د روزني پړاو,dictionary_phrase
+243,د روزني پیل,dictionary_phrase
+244,د روزني پای,dictionary_phrase
+245,د روزني ګډونوال,dictionary_phrase
+246,د ارزوني راپور,dictionary_phrase
+247,د ارزوني معیار,dictionary_phrase
+248,د ارزوني مهال,dictionary_phrase
+249,د ارزوني محل,dictionary_phrase
+250,د ارزوني پاڼه,dictionary_phrase
+251,د ارزوني بېلګه,dictionary_phrase
+252,د ارزوني پایله,dictionary_phrase
+253,د ارزوني غونډه,dictionary_phrase
+254,د ساتني وخت,dictionary_phrase
+255,د ساتني مسؤل,dictionary_phrase
+256,د ساتني تګلاره,dictionary_phrase
+257,د ساتني موخه,dictionary_phrase
+258,د ساتني لارښود,dictionary_phrase
+259,د ساتني پلان,dictionary_phrase
+260,د ساتني کار,dictionary_phrase
+261,د ساتني توکي,dictionary_phrase
+262,د ساتني اجازه,dictionary_phrase
+263,د ساتني لګښت,dictionary_phrase
+264,د پلټني بهېر,dictionary_phrase
+265,د پلټني راپور,dictionary_phrase
+266,د پلټني وخت,dictionary_phrase
+267,د پلټني فورمه,dictionary_phrase
+268,د پلټني ځای,dictionary_phrase
+269,د پلټني پوښتني,dictionary_phrase
+270,د پلټني ځوابونه,dictionary_phrase
+271,د پلټني مرکز,dictionary_phrase
+272,د پلټني ډله,dictionary_phrase
+273,د پلټني شواهد,dictionary_phrase
+274,د جوړوني پیل,dictionary_phrase
+275,د جوړوني پای,dictionary_phrase
+276,د جوړوني پړاو,dictionary_phrase
+277,د جوړوني پلان,dictionary_phrase
+278,د جوړوني شرایط,dictionary_phrase
+279,د جوړوني بیه,dictionary_phrase
+280,د جوړوني توکي,dictionary_phrase
+281,د جوړوني سند,dictionary_phrase
+282,د جوړوني موخه,dictionary_phrase
+283,د جوړوني ځای,dictionary_phrase
+284,د شمېرني راپور,dictionary_phrase
+285,د شمېرني معلومات,dictionary_phrase
+286,د شمېرني ځای,dictionary_phrase
+287,د شمېرني لار,dictionary_phrase
+288,د شمېرني وخت,dictionary_phrase
+289,د شمېرني جدول,dictionary_phrase
+290,د شمېرني نتیجه,dictionary_phrase
+291,د شمېرني وسایل,dictionary_phrase
+292,د شمېرني غړي,dictionary_phrase
+293,د شمېرني شمېره,dictionary_phrase
+294,د ناستي اجنډا,dictionary_phrase
+295,د ناستي ګډونوال,dictionary_phrase
+296,د ناستي شرایط,dictionary_phrase
+297,د ناستي پایله,dictionary_phrase
+298,د ناستي بلنه,dictionary_phrase
+299,د ناستي راپور,dictionary_phrase
+300,د ناستي خونه,dictionary_phrase
+301,د ناستي تأیید,dictionary_phrase
+302,د ناستي پیل,dictionary_phrase
+303,د ناستي پای,dictionary_phrase
+304,د غوښتني فورمه,dictionary_phrase
+305,د غوښتني لړۍ,dictionary_phrase
+306,د غوښتني مهال,dictionary_phrase
+307,د غوښتني موخه,dictionary_phrase
+308,د غوښتني ثبت,dictionary_phrase
+309,د غوښتني رد,dictionary_phrase
+310,د غوښتني دلیل,dictionary_phrase
+311,د غوښتني موضوع,dictionary_phrase
+312,د غوښتني جواب,dictionary_phrase
+313,یو لرګی,dictionary_phrase
+314,تاسو راسئ,dictionary_phrase
+315,د پزي,dictionary_phrase
+316,د خولې,dictionary_phrase
+317,د چنې,dictionary_phrase
+318,د ویالې,dictionary_phrase
+319,د کوڅې,dictionary_phrase
+320,د کلکین,dictionary_phrase
+321,تر کلکین لاندي,dictionary_phrase
+322,تر کلکین,dictionary_phrase
+323,کلکین ته,dictionary_phrase
+324,له کلکین څخه,dictionary_phrase
+325,کلکین خلاص دی,dictionary_phrase
+326,کلکین بند دی,dictionary_phrase
+327,کلکین خلاص کړ,dictionary_phrase
+328,کلکین بند کړ,dictionary_phrase
+329,پښې مي,dictionary_phrase
+330,پښې مي ستړي,dictionary_phrase
+331,پښې ستړي,dictionary_phrase
+332,پښې دي,dictionary_phrase
+333,پښې دي ستړي,dictionary_phrase
+334,تېري ورځي,dictionary_phrase
+335,د پزي سر,dictionary_phrase
+336,د خولې خوند,dictionary_phrase
+337,د چنې اوبه,dictionary_phrase
+338,د ویالې غاړه,dictionary_phrase
+339,د کوڅې پای,dictionary_phrase
+340,تر کلکین لاندي کښېنه,dictionary_phrase
+341,پښې مي ستړي دي,dictionary_phrase
+342,د غرمې لمونځ,dictionary_phrase
+343,د میاشتي پیل,dictionary_phrase
+344,د لاري ملګری,dictionary_phrase
+345,د دندي اعلان,dictionary_phrase
+346,د سیمي خلک,dictionary_phrase
+347,د نقشې له مخي,dictionary_phrase
+348,د ډلي غړی,dictionary_phrase
+349,خبري اتري,dictionary_phrase
+350,خپلمنځي خبري,dictionary_phrase
+351,له مخي تېر سو,dictionary_phrase
+352,اوبه تودې سوې,dictionary_phrase
+353,اوبه کمي سوې,dictionary_phrase
+354,لاري بندي سوې,dictionary_phrase
+355,کارونه پاته سول,dictionary_phrase
+356,غلی سه,dictionary_phrase
+357,چمتو سه,dictionary_phrase
+358,ور نژدې سه,dictionary_phrase
+359,ډاډه سه,dictionary_phrase
+360,هلته ورنژدې سو,dictionary_phrase
+361,له هغې ورځي راهیسي,dictionary_phrase
+362,سبا ته پاته سو,dictionary_phrase
+363,د ښځي نوم,dictionary_phrase
+364,د وني سیوری,dictionary_phrase
+365,د ژمني پوره کول,dictionary_phrase
+366,د لوبي میدان,dictionary_phrase
+367,د لاري سر,dictionary_phrase
+368,د مقالي عنوان,dictionary_phrase
+369,د پاڼي شمېره,dictionary_phrase
+370,د سوړي خوله,dictionary_phrase
+371,د ورځي رڼا,dictionary_phrase
+372,د ترانې ږغ,dictionary_phrase
+373,پرېکړي او لارښووني,dictionary_phrase
+374,لاري چاري,dictionary_phrase
+375,تاسو دواړه,dictionary_phrase
+376,تاسو ټول راسئ,dictionary_phrase
+377,ماشوم دي دلته راسي,dictionary_correction
+378,هغوی دي سبا راسي,dictionary_correction
+379,ته به کله راسې,dictionary_correction
+380,زه به ماښام راسم,dictionary_correction
+381,که ته راسې زه به خوشاله سم,dictionary_correction
+382,بېرته خپل کور ته ورسه,dictionary_correction
+383,هغې ته ورسه او حال یې واخله,dictionary_correction
+384,غواړم دفتر ته ورسم,dictionary_correction
+385,ته به بازار ته ورسې,dictionary_correction
+386,هغوی به نن ښار ته ورسي,dictionary_correction
+387,ته چي راسې خبر راکړه,dictionary_correction
+388,زه به درسم او مرسته به وکړم,dictionary_correction
+389,هغه به سبا درسي,dictionary_correction
+390,کار بشپړ سو,dictionary_correction
+391,غونډه پای ته ورسېده او پرېکړه وسوه,dictionary_correction
+392,موږ ټول حاضر سوو,dictionary_correction
+393,دوی پرون ستړي سول,dictionary_correction
+394,ته ولي ناوخته سوې,dictionary_correction
+395,دا کار باید نن وسي,dictionary_correction
+396,کېدای سي باران وسي,dictionary_correction
+397,څوک نه سي تلای,dictionary_correction
+398,دا کار نسو کولای,dictionary_correction
+399,هلته اوبه سته,dictionary_correction
+400,دلته څوک نسته,dictionary_correction
+401,په خونه کي کښېنه,dictionary_correction
+402,کتاب پر مېز کښېږده,dictionary_correction
+403,قلم مي په بکس کي کښېښود,dictionary_correction
+404,هلته کښېنم او انتظار کوم,dictionary_correction
+405,کښته ولاړ سه,dictionary_correction
+406,هغه له زینې کښته سو,dictionary_correction
+407,موږ له ښار سره نژدې اوسېږو,dictionary_correction
+408,لږ په لوړ ږغ خبري وکړه,dictionary_correction
+409,د غونډي له ګډونوالو سره همږغي وکړه,dictionary_correction
+410,ډوډۍ مي پر سترخان کښېښووله,dictionary_sentence
+411,ګډوه مي له اوبو ډکه کړه,dictionary_sentence
+412,مستې له یخه ځایه راواخله,dictionary_sentence
+413,د غاب څنډه ماته ده,dictionary_sentence
+414,ځاله د چت لاندي ده,dictionary_sentence
+415,لرګي د تنور څنګ ته کښېږده,dictionary_sentence
+416,نن مي له ترکاري سره دال پاخه کړل,dictionary_sentence
+417,د کاچوغي لاستی ګرم دی,dictionary_sentence
+418,ترموز مي د مېلمه مخ ته کښېښود,dictionary_sentence
+419,پر تودو ډوډیو پاک دسمال وغوړوه,dictionary_sentence
+420,وړه هګۍ له لوښي راواخله,dictionary_sentence
+421,په شلومبو کښي لږ مالګه واچوه,dictionary_sentence
+422,بابا مو چای بې بورې څښي,dictionary_sentence
+423,مانده وریجي په لوښي کښي پټي کړه,dictionary_sentence
+424,ژړ کډو مي پر دوو برخو پرې کړ,dictionary_sentence
+425,پخې پټاټې د ماشومانو دپاره پرېږده,dictionary_sentence
+426,د هندوانې یوه ټوټه ما ته هم راکه,dictionary_sentence
+427,ګندنه په ابو سره پرېوله,dictionary_sentence
+428,د غوښو ښوروا مي بیا توده کړه,dictionary_sentence
+429,ترکاریو ته لږ کشنیز ورواچوه,dictionary_sentence
+430,کلکین ته نژدې یو بالښت کښېږده,dictionary_sentence
+431,د کټ پر سر نالي هواره کړه,dictionary_sentence
+432,تکیه مي د دېوال سره کښېښووله,dictionary_sentence
+433,ګونۍ له برنډې دننه راواچوه,dictionary_sentence
+434,ټوکرۍ یې له دروازې سره ایښې ده,dictionary_sentence
+435,د انګړ په کونج کښي سیوری دی,dictionary_sentence
+436,د شپې باد دوړې راوړي,dictionary_sentence
+437,د زینې پر سر څراغ ولګوه,dictionary_sentence
+438,خالي لوښي مي جلا کښېښوول,dictionary_sentence
+439,پر ټغر له لندو بوټو سره مه راځه,dictionary_sentence
+440,بوټونه مي په برنډه کښي وچېږي,dictionary_sentence
+441,ماشوم خپله خولۍ پېژني,dictionary_sentence
+442,په صدرۍ کښي د قلم ځای سته,dictionary_sentence
+443,لنګوټه مي د مېلمه دپاره برابره کړه,dictionary_sentence
+444,پټو مي پر اوږه واچاوه,dictionary_sentence
+445,جرابي دي له بوټو سره واخله,dictionary_sentence
+446,د پرتوګ بند مي شلېدلی دی,dictionary_sentence
+447,پر زړې چوکۍ نوی پوښ واچوه,dictionary_sentence
+448,د کمیس لستوڼی لږ لنډ دی,dictionary_sentence
+449,ښۍ څپلۍ تر کټ لاندي ده,dictionary_sentence
+450,زردکه مي له نخودو سره پخه کړه,dictionary_sentence
+451,له انارو څخه یوه دانه پر مځکه ولوېده,dictionary_sentence
+452,د انځرو ونه سږ کال ډېره مېوه لري,dictionary_sentence
+453,په باغ کښي سپین توتان پاخه دي,dictionary_sentence
+454,خټکی له ډنډر څخه وپېژنه,dictionary_sentence
+455,بیچۍ تر پخېدو پوري پر بوټي پرېږده,dictionary_sentence
+456,خورما مو له چای سره راواخیسته,dictionary_sentence
+457,د جوز پوستکی کلک دی,dictionary_sentence
+458,رومیان مي د سهار په یخنۍ کښي راټول کړل,dictionary_sentence
+459,دوې مولۍ مي په بوجۍ کښي واچولې,dictionary_sentence
+460,د بازار پر سر ګڼه ګوڼه ده,dictionary_sentence
+461,ټوکر مي په متر واخیست,dictionary_sentence
+462,وړې پیسې په بټوه کښي وساته,dictionary_sentence
+463,دوکاندار ته د سامان لیست وښیه,dictionary_sentence
+464,موږ د غوښو بیه وپوښتله,dictionary_sentence
+465,ترازو ته تر تللو مخکي وګوره,dictionary_sentence
+466,له غرمې مخکي به منډيي ته ولاړ سو,dictionary_sentence
+467,دا ټوکر په دې بیه نه اخلم,dictionary_sentence
+468,دوکاندار مي د پاته پیسو حساب راکړ,dictionary_sentence
+469,د مال پوښ ښه ټینګ وتړه,dictionary_sentence
+470,د کارېز اوبه تر بڼ پوري رسېږي,dictionary_sentence
+471,د ویالې غاړه مي په ډبرو ټینګه کړه,dictionary_sentence
+472,د جوارو پټی نن اوبه غواړي,dictionary_sentence
+473,په کرونده کښي یوه پوله نړېدلې ده,dictionary_sentence
+474,باغوان وچه څانګه پرې کړه,dictionary_sentence
+475,پر نیالګي ډېرې اوبه مه اچوه,dictionary_sentence
+476,د ونو لاندي واښه راټول کړه,dictionary_sentence
+477,سږ کال پر غنمو باران پر وخت وسو,dictionary_sentence
+478,د مځکي خاوره لا لنده ده,dictionary_sentence
+479,د انګورو تاک دېوال ته ورمښلول سوی دی,dictionary_sentence
+480,مېږه له رمې راجلا سوه,dictionary_sentence
+481,اوزه د انګړ له وره ووته,dictionary_sentence
+482,غوا ته د واښو پلنډه کښېږده,dictionary_sentence
+483,د چرګو اوبه هر سهار بدلوو,dictionary_sentence
+484,سپي د شپې پر لاري غپا وکړه,dictionary_sentence
+485,د مرغانو ځاله مه خرابوه,dictionary_sentence
+486,مېږی د ډوډۍ وړې ذرې وړي,dictionary_sentence
+487,لړم تر ډبري لاندي پټ و,dictionary_sentence
+488,مار له لاري واوښت,dictionary_sentence
+489,سوخندره د باغ پر دېوال ناسته وه,dictionary_sentence
+490,د لیک په پای کښي خپل نوم ولیکه,dictionary_sentence
+491,د غوښتنلیک موضوع لنډه وساته,dictionary_sentence
+492,لیک مي د ریاست دفتر ته ورساوه,dictionary_sentence
+493,د غونډي وخت له ګډونوالو سره شریک کړه,dictionary_sentence
+494,د راپور په پاڼه کښي نېټه ولیکه,dictionary_sentence
+495,د ناستي پرېکړي مي ثبت کړې,dictionary_sentence
+496,د ادارې د اړیکي شمېره راولېږه,dictionary_sentence
+497,غوښتنه به د ریاست مقام ته وړاندي کړو,dictionary_sentence
+498,موږ ته د لیک کاپي راپاته سوه,dictionary_sentence
+499,نوم لیکنه د دغې پاڼي له لاري کېږي,dictionary_sentence
+500,ښوونکي مي پر تخته مثال ولیکه,dictionary_sentence
+501,د کتاب درېیم مخ راواړوه,dictionary_sentence
+502,زده کوونکو په وار سره کتاب ولوست,dictionary_sentence
+503,قلم دي په بکس کښي کښېږده,dictionary_sentence
+504,د ازمویني پوښتنه په غور ولوله,dictionary_sentence
+505,یو ملګري مي نوې کتابچه راوړل,dictionary_sentence
+506,موږ ته نن دوه ساعته درس راکړل سو,dictionary_sentence
+507,هر زده‌کوونکی دي خپله لیکنه وګوري,dictionary_sentence
+508,ښوونځي ته د تلو لاره لنډه ده,dictionary_sentence
+509,د ټولګي په پای کښي څراغ بند کړه,dictionary_sentence
+510,له کتابتونه مي یو زوړ کتاب راوړ,dictionary_sentence
+511,د نندارتون پر مېز انځورونه پراته دي,dictionary_sentence
+512,هنرمند خپل اثر په پښتو تشریح کړ,dictionary_sentence
+513,ماشومانو د متلونو معناوي وپوښتلې,dictionary_sentence
+514,لیکوال د خپل کتاب یوه برخه ولوستل,dictionary_sentence
+515,د مجلس په پای کښي د ګډونوالو مننه وسوه,dictionary_sentence
+516,مېلمانه د نندارتون په دوهمه خونه کښي راغونډ سول,dictionary_sentence
+517,د موزیم زړې نسخې په ښیښه کښي خوندي دي,dictionary_sentence
+518,سازنده تر سندري مخکي خپل ساز عیار کړ,dictionary_sentence
+519,د کتاب پر پوښ د لیکوال نوم ښکاري,dictionary_sentence
+520,د سفر دپاره توښه له مخکي برابره کړه,dictionary_sentence
+521,له تمځایه تر کلي پوري مو پلي تګ وکړ,dictionary_sentence
+522,د موټر بتۍ مي د شپې وازمویلې,dictionary_sentence
+523,د باران له امله څړک لوند دی,dictionary_sentence
+524,پر تنګه لار کرار ځه,dictionary_sentence
+525,سایکل مي د وره دننه درولی دی,dictionary_sentence
+526,په لاره کښي له ملګري سره مخ سوم,dictionary_sentence
+527,د موټر کلي مي په جېب کښي پاته سوه,dictionary_sentence
+528,د پله پر سر مو لږ دمه وکړه,dictionary_sentence
+529,تر ماښام مخکي به کور ته ورسېږو,dictionary_sentence
+530,په سهار کښي هوا لږ سړه وه,dictionary_sentence
+531,له څلورنۍ راهیسي باد لګېږي,dictionary_sentence
+532,ماښام ته ښايي باران وسي,dictionary_sentence
+533,سپرلی په باغ کښي نمانځو,dictionary_sentence
+534,غرمه مي د وني په سیوري کښي تېره کړه,dictionary_sentence
+535,د واوري تر اورېدو وروسته لار بنده سوه,dictionary_sentence
+536,د شنې غونډۍ پر سر وریځ ولاړه وه,dictionary_sentence
+537,د تېري شپې باران ځیني لاري بندي کړې,dictionary_sentence
+538,لمر د غرونو شا ته ولوېدی,dictionary_sentence
+539,د اوړي په تودو شپو کښي پر بام کښېنو,dictionary_sentence
+540,ډاکټر مي د لاس پټۍ بدله کړه,dictionary_sentence
+541,د دوا وخت په کاغذ ولیکه,dictionary_sentence
+542,ماشوم له خوبه روغ جوړ راکښېناست,dictionary_sentence
+543,زړه مي د هغه پر حال خوږ سو,dictionary_sentence
+544,سر مي له ستړیا دردېږي,dictionary_sentence
+545,له لږ دمې وروسته به بیا ولاړ سو,dictionary_sentence
+546,د پښې نوک مي مات سوی دی,dictionary_sentence
+547,د سترګي درد تر ماښامه کم سو,dictionary_sentence
+548,مړوند مي په کار کښي ژوبل سو,dictionary_sentence
+549,پښې مي په یخو اوبو پرېولې,dictionary_sentence
+550,د اکا زوی مي پرون راورسېدی,dictionary_sentence
+551,خورځي ته د کور لاره وښیه,dictionary_sentence
+552,خوریی مي نن د کور په کار کښي مرسته وکړه,dictionary_sentence
+553,له عمې سره مي د ماښام د چای دوې پیالې وڅښلې,dictionary_sentence
+554,مشر ورور مي تر ما وړاندي راووت,dictionary_sentence
+555,د کور د کوچنیانو دپاره کتابونه راوړو,dictionary_sentence
+556,تاسو دواړه دلته راسئ,dictionary_sentence
+557,ماشوم ته ورو خبري وکړه,dictionary_sentence
+558,نیکه مي د کلي پخوانۍ کیسه کول,dictionary_sentence
+559,کوچنۍ خور مي د مېلمنو هرکلی وکړ,dictionary_sentence
+560,له یونه وروسته به کار پیل کړو,dictionary_sentence
+561,تاسو چي تیار سوئ باره به موږ روان سو,dictionary_sentence
+562,بالا زه د چای دپاره نه درېږم,dictionary_sentence
+563,د بګړۍ ول دي لږ سم کړه,dictionary_sentence
+564,سبا به د رود غاړي ته ورسو,dictionary_sentence
+565,د بېلتون وخت ژر تېر نه سو,dictionary_sentence
+566,بارايي د کلي پر سر باد لګېدی,dictionary_sentence
+567,بړستن مي د ژمي دپاره وساته,dictionary_sentence
+568,دوړدوړکی د کروندي پر سر پورته سو,dictionary_sentence
+569,د دریاب غاړه مو ماښام ولیده,dictionary_sentence
+570,پیغام مي ملګري ته واستاوه,dictionary_sentence
+571,د دې کتاب نوم راته ولیکه,dictionary_sentence
+572,د عکس لاندي یې نېټه ورزیاته کړه,dictionary_sentence
+573,په متن کښي بېځایه فاصله لیرې کړه,dictionary_sentence
+574,زه د پای ټکي ته منتظر یم,dictionary_sentence
+575,خپل ږغ مي بیا واورېدی,dictionary_sentence
+576,د پاڼي سر ته په یوه ټک ورسه,dictionary_sentence
+577,دا جمله مي په خپله لیکلې ده,dictionary_sentence
+578,لاسوند مي په بل نوم خوندي کړ,dictionary_sentence
+579,د لیکلو ځای ته له پاسه وګوره,dictionary_sentence
+580,تر څو چي راورسېږې زه دلته یم,dictionary_sentence
+581,ستا خبره مي په غور واورېدل,dictionary_sentence
+582,سبا به دا موضوع بیا وڅېړو,dictionary_sentence
+583,پر دغه کار یوه ورځ لګېږي,dictionary_sentence
+584,د لویانو وینا تر پایه واوره,dictionary_sentence
+585,په بیړه کښي پرېکړه مه کوه,dictionary_sentence
+586,هر زده کوونکی په خپل وار خبري کوي,dictionary_sentence
+587,موږ پر خپله لار روان یو,dictionary_sentence
+588,تر تګ مخکي د مشر اجازه واخله,dictionary_sentence
+589,د خبرو تر منځ لږ دمه وکړه,dictionary_sentence
+590,ما هغه په نژدې کوڅه کښي ولیدی,dictionary_sentence
+591,د توري تیږي شا ته څوک ولاړ دی؟,dictionary_sentence
+592,ماشومان په رڼا کښي لوبي کوي,dictionary_sentence
+593,ښه خبر مي له ملګري واورېدی,dictionary_sentence
+594,نوی پُل د کلي لاره لنډوي,dictionary_sentence
+595,په وړوکي کار هم ښه ګټه کېږي,dictionary_sentence
+596,د لوښي پر څنډه درز سوی دی,dictionary_sentence
+597,کله چي وخت لرې دا کتاب ولوله,dictionary_sentence
+598,د پرون لیک مي نن پیدا کړ,dictionary_sentence
+599,نور کارونه به په خپل وار ترسره کوو,dictionary_sentence
+600,ته د برنډې له سره څه ګورې؟,dictionary_sentence
+601,باغوان د وني وچي پاڼي ګوري,dictionary_sentence
+602,د مېلمنو نومونه مي په یاد دي,dictionary_sentence
+603,یوه وړه هګۍ په ټوکرۍ کښي ده,dictionary_sentence
+604,ته د لاري سر ته ولاړ یې,dictionary_sentence
+605,تاسو خپل حسابونه په دقت وګورئ,dictionary_sentence
+606,یو سړی له موږ سره په لار کښي یو ځای سو,dictionary_sentence
+607,په خونه کښي درې وړې کړکۍ دي,dictionary_sentence
+608,د سترګو پټولو سره ستونزه نه حل کېږي,dictionary_sentence
+609,که ناوخته سو، خبر راکړه,dictionary_sentence

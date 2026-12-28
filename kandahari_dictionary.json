@@ -1,0 +1,3047 @@
+[
+  {
+    "id": 1,
+    "text": "دا کار",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 2,
+    "text": "او چای",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 3,
+    "text": "او ډوډۍ",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 4,
+    "text": "احمد خاکسار نه دی",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 5,
+    "text": "د لحاظ",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 6,
+    "text": "ژر تر ژره",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 7,
+    "text": "لا لنده",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 8,
+    "text": "ښوروا",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 9,
+    "text": "مالګه واچوه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 10,
+    "text": "پر خپله لار",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 11,
+    "text": "ږرۍ مي ماته سوه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 12,
+    "text": "سړی څه نه ګوري",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 13,
+    "text": "هغه څه نه ګوري",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 14,
+    "text": "ته څه نه ګورې",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 15,
+    "text": "ته څه ګورې",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 16,
+    "text": "خبري وسوې",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 17,
+    "text": "چاري سوي دي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 18,
+    "text": "بخښنه غوښتل",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 19,
+    "text": "د دې دپاره",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 20,
+    "text": "کښته یې کښېږده",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 21,
+    "text": "د هري یا",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 22,
+    "text": "د هري پاڼي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 23,
+    "text": "د دې برخي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 24,
+    "text": "د نوم لیکني",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 25,
+    "text": "د کتني",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 26,
+    "text": "د ازمویني",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 27,
+    "text": "د زده کړي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 28,
+    "text": "د ژبي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 29,
+    "text": "د خوني",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 30,
+    "text": "د ستونزي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 31,
+    "text": "د پرېکړي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 32,
+    "text": "د اوونۍ",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 33,
+    "text": "قلم دي زما سره",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 34,
+    "text": "قلم دي هم دلته",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 35,
+    "text": "دا ولي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 36,
+    "text": "ولي راغلې",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 37,
+    "text": "تاسو ولي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 38,
+    "text": "د غوښتني تایید",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 39,
+    "text": "د ویناوو سرچنې",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 40,
+    "text": "د ارزوني بهېر",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 41,
+    "text": "د بلني کارټ",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 42,
+    "text": "د ارزوني ځواب",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 43,
+    "text": "ستا کار",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 44,
+    "text": "خبر وي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 45,
+    "text": "کښته راسه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 46,
+    "text": "کښته کېدل",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 47,
+    "text": "کښته کېږه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 48,
+    "text": "کښته ولاړم",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 49,
+    "text": "کښته ولاړل",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 50,
+    "text": "کښته کړه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 51,
+    "text": "کښته کړئ",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 52,
+    "text": "کښته راوړه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 53,
+    "text": "کښته روان دی",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 54,
+    "text": "کښته ناست دی",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 55,
+    "text": "دلته کښېنه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 56,
+    "text": "هلته کښېنه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 57,
+    "text": "نژدې کښېنه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 58,
+    "text": "زما تر څنګ کښېنه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 59,
+    "text": "پر څوکۍ کښېنه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 60,
+    "text": "پر څوکۍ کښېنئ",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 61,
+    "text": "راسئ کښېنو",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 62,
+    "text": "مخامخ کښېنه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 63,
+    "text": "زامن کښېناستل",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 64,
+    "text": "ورسره کښېناستم",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 65,
+    "text": "پر مېز کښېږده",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 66,
+    "text": "پر مېز کښېښود",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 67,
+    "text": "بېرته کښېږده",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 68,
+    "text": "هلته یې کښېږده",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 69,
+    "text": "نژدې دی",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 70,
+    "text": "نژدې ده",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 71,
+    "text": "نژدې لاري",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 72,
+    "text": "نژدې ملګری",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 73,
+    "text": "لږ غوندي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 74,
+    "text": "د پرون ورځي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 75,
+    "text": "د نن ورځي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 76,
+    "text": "د سبا ورځي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 77,
+    "text": "د ورځي نوم",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 78,
+    "text": "د اړیکي شمېره",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 79,
+    "text": "د اړیکي پته",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 80,
+    "text": "د غونډي ځای",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 81,
+    "text": "د غونډي وخت",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 82,
+    "text": "د غونډي پایله",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 83,
+    "text": "د ناستي ځای",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 84,
+    "text": "د ناستي وخت",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 85,
+    "text": "د ناستي نېټه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 86,
+    "text": "د همکارۍ لاري",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 87,
+    "text": "د بلني مکتوب",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 88,
+    "text": "د فورمې ډکول",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 89,
+    "text": "د غوښتني لیک",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 90,
+    "text": "د غوښتني شمېره",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 91,
+    "text": "د غوښتني حالت",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 92,
+    "text": "د پوښتني جواب",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 93,
+    "text": "د پوښتني ځای",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 94,
+    "text": "د وینا برخي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 95,
+    "text": "د روزني مرکز",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 96,
+    "text": "د روزني کورس",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 97,
+    "text": "د سپارني نېټه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 98,
+    "text": "د پاڼي پته",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 99,
+    "text": "د پاڼي سرلیک",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 100,
+    "text": "د پاڼي کښته",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 101,
+    "text": "د لیکني برخه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 102,
+    "text": "د لیکني بڼه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 103,
+    "text": "د لیکني تېروتنه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 104,
+    "text": "د سموني تڼۍ",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 105,
+    "text": "د سموني بېلګه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 106,
+    "text": "د کلمې معنا",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 107,
+    "text": "د سموني پایله",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 108,
+    "text": "د نندارې لاري",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 109,
+    "text": "د نندارتون جوړوني چاري",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 110,
+    "text": "د پروژې د څارني راپور",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 111,
+    "text": "د پلټني پایله",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 112,
+    "text": "د ازمایښت لاري",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 113,
+    "text": "د ستایني لیک",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 114,
+    "text": "د شمېرني پاڼه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 115,
+    "text": "د کاروني لارښود",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 116,
+    "text": "د جوړوني وخت",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 117,
+    "text": "د ساتني ځای",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 118,
+    "text": "د ننداري ځای",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 119,
+    "text": "د ننداري وخت",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 120,
+    "text": "د ننداري ټکټ",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 121,
+    "text": "د ننداري لپاره",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 122,
+    "text": "د ننداري تالار",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 123,
+    "text": "د ننداري ورځ",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 124,
+    "text": "د ننداري لارښود",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 125,
+    "text": "د ننداري انځور",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 126,
+    "text": "د ننداري پوښتني",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 127,
+    "text": "د ننداري بلنه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 128,
+    "text": "د څېړني پیل",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 129,
+    "text": "د څېړني پای",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 130,
+    "text": "د څېړني ځای",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 131,
+    "text": "د څېړني وخت",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 132,
+    "text": "د څېړني پایله",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 133,
+    "text": "د څېړني راپور",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 134,
+    "text": "د څېړني تګلاره",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 135,
+    "text": "د څېړني موضوع",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 136,
+    "text": "د څېړني پوښتنه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 137,
+    "text": "د څېړني لګښت",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 138,
+    "text": "د څارني جدول",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 139,
+    "text": "د څارني لارښود",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 140,
+    "text": "د څارني وخت",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 141,
+    "text": "د څارني موخه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 142,
+    "text": "د څارني راپور",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 143,
+    "text": "د څارني برخه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 144,
+    "text": "د څارني مسؤل",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 145,
+    "text": "د څارني پایله",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 146,
+    "text": "د څارني شرایط",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 147,
+    "text": "د څارني مهالویش",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 148,
+    "text": "د همکارۍ لارښووني",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 149,
+    "text": "د همکارۍ کړنلاري",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 150,
+    "text": "د همکارۍ بېلګي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 151,
+    "text": "د همکارۍ تګلاري",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 152,
+    "text": "د همکارۍ پایلي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 153,
+    "text": "د همکارۍ مسؤلي ادارې",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 154,
+    "text": "د همکارۍ ګډي چاري",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 155,
+    "text": "د همکارۍ اړیکي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 156,
+    "text": "د همکارۍ ستونزي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 157,
+    "text": "د همکارۍ غوښتني",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 158,
+    "text": "د ښووني مرکز",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 159,
+    "text": "د ښووني طریقه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 160,
+    "text": "د ښووني پړاو",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 161,
+    "text": "د ښووني پلان",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 162,
+    "text": "د ښووني وخت",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 163,
+    "text": "د ښووني ژبه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 164,
+    "text": "د ښووني مسؤل",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 165,
+    "text": "د ښووني ټولګی",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 166,
+    "text": "د ښووني کچه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 167,
+    "text": "د ښووني بهېر",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 168,
+    "text": "د زده کړي کورس",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 169,
+    "text": "د زده کړي موخه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 170,
+    "text": "د زده کړي وخت",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 171,
+    "text": "د زده کړي مرکز",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 172,
+    "text": "د زده کړي کچه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 173,
+    "text": "د زده کړي کلونه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 174,
+    "text": "د زده کړي ازموینه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 175,
+    "text": "د زده کړي مرسته",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 176,
+    "text": "د زده کړي پړاو",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 177,
+    "text": "د زده کړي لارښود",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 178,
+    "text": "د لیکني ځای",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 179,
+    "text": "د لیکني وخت",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 180,
+    "text": "د لیکني پیل",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 181,
+    "text": "د لیکني پای",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 182,
+    "text": "د لیکني موخه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 183,
+    "text": "د لیکني اصل",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 184,
+    "text": "د لیکني تمرین",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 185,
+    "text": "د لیکني لارښود",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 186,
+    "text": "د لیکني اندازه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 187,
+    "text": "د لیکني کیفیت",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 188,
+    "text": "د ژباړي بهېر",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 189,
+    "text": "د ژباړي شرایط",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 190,
+    "text": "د ژباړي بیه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 191,
+    "text": "د ژباړي وخت",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 192,
+    "text": "د ژباړي تګلاره",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 193,
+    "text": "د ژباړي پایله",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 194,
+    "text": "د ژباړي لارښود",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 195,
+    "text": "د ژباړي فورمه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 196,
+    "text": "د ژباړي کچه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 197,
+    "text": "د ژباړي مرکز",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 198,
+    "text": "د ویناوو پیل",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 199,
+    "text": "د ویناوو پایلي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 200,
+    "text": "د ویناوو برخي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 201,
+    "text": "د ویناوو تګلاري",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 202,
+    "text": "د ویناوو لاري",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 203,
+    "text": "د ویناوو لارښووني",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 204,
+    "text": "د ویناوو ژباړي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 205,
+    "text": "د ویناوو څېړني",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 206,
+    "text": "د ویناوو څارني",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 207,
+    "text": "د بلني لیک",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 208,
+    "text": "د بلني متن",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 209,
+    "text": "د بلني وخت",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 210,
+    "text": "د بلني پته",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 211,
+    "text": "د بلني شرایط",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 212,
+    "text": "د بلني جواب",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 213,
+    "text": "د بلني استول",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 214,
+    "text": "د بلني ترلاسه کول",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 215,
+    "text": "د بلني شمېره",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 216,
+    "text": "د سپارني ځای",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 217,
+    "text": "د سپارني وخت",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 218,
+    "text": "د سپارني لپاره",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 219,
+    "text": "د سپارني لارښود",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 220,
+    "text": "د سپارني شرایط",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 221,
+    "text": "د سپارني رسید",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 222,
+    "text": "د سپارني لار",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 223,
+    "text": "د سپارني پړاو",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 224,
+    "text": "د سپارني اجازه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 225,
+    "text": "د سپارني معلومات",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 226,
+    "text": "د پخلایني غونډه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 227,
+    "text": "د پخلایني ترتیب",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 228,
+    "text": "د پخلایني مهال",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 229,
+    "text": "د پخلایني سند",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 230,
+    "text": "د پخلایني لاره",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 231,
+    "text": "د پخلایني تګلاره",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 232,
+    "text": "د پخلایني هوکړه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 233,
+    "text": "د پخلایني هڅه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 234,
+    "text": "د پخلایني وړاندیز",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 235,
+    "text": "د پخلایني بهېر",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 236,
+    "text": "د روزني مهالویش",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 237,
+    "text": "د روزني خونه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 238,
+    "text": "د روزني موضوع",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 239,
+    "text": "د روزني موده",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 240,
+    "text": "د روزني پروګرام",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 241,
+    "text": "د روزني بهېر",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 242,
+    "text": "د روزني پړاو",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 243,
+    "text": "د روزني پیل",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 244,
+    "text": "د روزني پای",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 245,
+    "text": "د روزني ګډونوال",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 246,
+    "text": "د ارزوني راپور",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 247,
+    "text": "د ارزوني معیار",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 248,
+    "text": "د ارزوني مهال",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 249,
+    "text": "د ارزوني محل",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 250,
+    "text": "د ارزوني پاڼه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 251,
+    "text": "د ارزوني بېلګه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 252,
+    "text": "د ارزوني پایله",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 253,
+    "text": "د ارزوني غونډه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 254,
+    "text": "د ساتني وخت",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 255,
+    "text": "د ساتني مسؤل",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 256,
+    "text": "د ساتني تګلاره",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 257,
+    "text": "د ساتني موخه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 258,
+    "text": "د ساتني لارښود",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 259,
+    "text": "د ساتني پلان",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 260,
+    "text": "د ساتني کار",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 261,
+    "text": "د ساتني توکي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 262,
+    "text": "د ساتني اجازه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 263,
+    "text": "د ساتني لګښت",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 264,
+    "text": "د پلټني بهېر",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 265,
+    "text": "د پلټني راپور",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 266,
+    "text": "د پلټني وخت",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 267,
+    "text": "د پلټني فورمه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 268,
+    "text": "د پلټني ځای",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 269,
+    "text": "د پلټني پوښتني",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 270,
+    "text": "د پلټني ځوابونه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 271,
+    "text": "د پلټني مرکز",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 272,
+    "text": "د پلټني ډله",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 273,
+    "text": "د پلټني شواهد",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 274,
+    "text": "د جوړوني پیل",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 275,
+    "text": "د جوړوني پای",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 276,
+    "text": "د جوړوني پړاو",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 277,
+    "text": "د جوړوني پلان",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 278,
+    "text": "د جوړوني شرایط",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 279,
+    "text": "د جوړوني بیه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 280,
+    "text": "د جوړوني توکي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 281,
+    "text": "د جوړوني سند",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 282,
+    "text": "د جوړوني موخه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 283,
+    "text": "د جوړوني ځای",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 284,
+    "text": "د شمېرني راپور",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 285,
+    "text": "د شمېرني معلومات",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 286,
+    "text": "د شمېرني ځای",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 287,
+    "text": "د شمېرني لار",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 288,
+    "text": "د شمېرني وخت",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 289,
+    "text": "د شمېرني جدول",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 290,
+    "text": "د شمېرني نتیجه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 291,
+    "text": "د شمېرني وسایل",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 292,
+    "text": "د شمېرني غړي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 293,
+    "text": "د شمېرني شمېره",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 294,
+    "text": "د ناستي اجنډا",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 295,
+    "text": "د ناستي ګډونوال",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 296,
+    "text": "د ناستي شرایط",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 297,
+    "text": "د ناستي پایله",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 298,
+    "text": "د ناستي بلنه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 299,
+    "text": "د ناستي راپور",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 300,
+    "text": "د ناستي خونه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 301,
+    "text": "د ناستي تأیید",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 302,
+    "text": "د ناستي پیل",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 303,
+    "text": "د ناستي پای",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 304,
+    "text": "د غوښتني فورمه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 305,
+    "text": "د غوښتني لړۍ",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 306,
+    "text": "د غوښتني مهال",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 307,
+    "text": "د غوښتني موخه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 308,
+    "text": "د غوښتني ثبت",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 309,
+    "text": "د غوښتني رد",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 310,
+    "text": "د غوښتني دلیل",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 311,
+    "text": "د غوښتني موضوع",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 312,
+    "text": "د غوښتني جواب",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 313,
+    "text": "یو لرګی",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 314,
+    "text": "تاسو راسئ",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 315,
+    "text": "د پزي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 316,
+    "text": "د خولې",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 317,
+    "text": "د چنې",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 318,
+    "text": "د ویالې",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 319,
+    "text": "د کوڅې",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 320,
+    "text": "د کلکین",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 321,
+    "text": "تر کلکین لاندي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 322,
+    "text": "تر کلکین",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 323,
+    "text": "کلکین ته",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 324,
+    "text": "له کلکین څخه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 325,
+    "text": "کلکین خلاص دی",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 326,
+    "text": "کلکین بند دی",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 327,
+    "text": "کلکین خلاص کړ",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 328,
+    "text": "کلکین بند کړ",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 329,
+    "text": "پښې مي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 330,
+    "text": "پښې مي ستړي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 331,
+    "text": "پښې ستړي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 332,
+    "text": "پښې دي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 333,
+    "text": "پښې دي ستړي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 334,
+    "text": "تېري ورځي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 335,
+    "text": "د پزي سر",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 336,
+    "text": "د خولې خوند",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 337,
+    "text": "د چنې اوبه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 338,
+    "text": "د ویالې غاړه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 339,
+    "text": "د کوڅې پای",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 340,
+    "text": "تر کلکین لاندي کښېنه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 341,
+    "text": "پښې مي ستړي دي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 342,
+    "text": "د غرمې لمونځ",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 343,
+    "text": "د میاشتي پیل",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 344,
+    "text": "د لاري ملګری",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 345,
+    "text": "د دندي اعلان",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 346,
+    "text": "د سیمي خلک",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 347,
+    "text": "د نقشې له مخي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 348,
+    "text": "د ډلي غړی",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 349,
+    "text": "خبري اتري",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 350,
+    "text": "خپلمنځي خبري",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 351,
+    "text": "له مخي تېر سو",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 352,
+    "text": "اوبه تودې سوې",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 353,
+    "text": "اوبه کمي سوې",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 354,
+    "text": "لاري بندي سوې",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 355,
+    "text": "کارونه پاته سول",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 356,
+    "text": "غلی سه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 357,
+    "text": "چمتو سه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 358,
+    "text": "ور نژدې سه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 359,
+    "text": "ډاډه سه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 360,
+    "text": "هلته ورنژدې سو",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 361,
+    "text": "له هغې ورځي راهیسي",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 362,
+    "text": "سبا ته پاته سو",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 363,
+    "text": "د ښځي نوم",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 364,
+    "text": "د وني سیوری",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 365,
+    "text": "د ژمني پوره کول",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 366,
+    "text": "د لوبي میدان",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 367,
+    "text": "د لاري سر",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 368,
+    "text": "د مقالي عنوان",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 369,
+    "text": "د پاڼي شمېره",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 370,
+    "text": "د سوړي خوله",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 371,
+    "text": "د ورځي رڼا",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 372,
+    "text": "د ترانې ږغ",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 373,
+    "text": "پرېکړي او لارښووني",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 374,
+    "text": "لاري چاري",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 375,
+    "text": "تاسو دواړه",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 376,
+    "text": "تاسو ټول راسئ",
+    "category": "dictionary_phrase"
+  },
+  {
+    "id": 377,
+    "text": "ماشوم دي دلته راسي",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 378,
+    "text": "هغوی دي سبا راسي",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 379,
+    "text": "ته به کله راسې",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 380,
+    "text": "زه به ماښام راسم",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 381,
+    "text": "که ته راسې زه به خوشاله سم",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 382,
+    "text": "بېرته خپل کور ته ورسه",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 383,
+    "text": "هغې ته ورسه او حال یې واخله",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 384,
+    "text": "غواړم دفتر ته ورسم",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 385,
+    "text": "ته به بازار ته ورسې",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 386,
+    "text": "هغوی به نن ښار ته ورسي",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 387,
+    "text": "ته چي راسې خبر راکړه",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 388,
+    "text": "زه به درسم او مرسته به وکړم",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 389,
+    "text": "هغه به سبا درسي",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 390,
+    "text": "کار بشپړ سو",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 391,
+    "text": "غونډه پای ته ورسېده او پرېکړه وسوه",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 392,
+    "text": "موږ ټول حاضر سوو",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 393,
+    "text": "دوی پرون ستړي سول",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 394,
+    "text": "ته ولي ناوخته سوې",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 395,
+    "text": "دا کار باید نن وسي",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 396,
+    "text": "کېدای سي باران وسي",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 397,
+    "text": "څوک نه سي تلای",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 398,
+    "text": "دا کار نسو کولای",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 399,
+    "text": "هلته اوبه سته",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 400,
+    "text": "دلته څوک نسته",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 401,
+    "text": "په خونه کي کښېنه",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 402,
+    "text": "کتاب پر مېز کښېږده",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 403,
+    "text": "قلم مي په بکس کي کښېښود",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 404,
+    "text": "هلته کښېنم او انتظار کوم",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 405,
+    "text": "کښته ولاړ سه",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 406,
+    "text": "هغه له زینې کښته سو",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 407,
+    "text": "موږ له ښار سره نژدې اوسېږو",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 408,
+    "text": "لږ په لوړ ږغ خبري وکړه",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 409,
+    "text": "د غونډي له ګډونوالو سره همږغي وکړه",
+    "category": "dictionary_correction"
+  },
+  {
+    "id": 410,
+    "text": "ډوډۍ مي پر سترخان کښېښووله",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 411,
+    "text": "ګډوه مي له اوبو ډکه کړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 412,
+    "text": "مستې له یخه ځایه راواخله",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 413,
+    "text": "د غاب څنډه ماته ده",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 414,
+    "text": "ځاله د چت لاندي ده",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 415,
+    "text": "لرګي د تنور څنګ ته کښېږده",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 416,
+    "text": "نن مي له ترکاري سره دال پاخه کړل",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 417,
+    "text": "د کاچوغي لاستی ګرم دی",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 418,
+    "text": "ترموز مي د مېلمه مخ ته کښېښود",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 419,
+    "text": "پر تودو ډوډیو پاک دسمال وغوړوه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 420,
+    "text": "وړه هګۍ له لوښي راواخله",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 421,
+    "text": "په شلومبو کښي لږ مالګه واچوه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 422,
+    "text": "بابا مو چای بې بورې څښي",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 423,
+    "text": "مانده وریجي په لوښي کښي پټي کړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 424,
+    "text": "ژړ کډو مي پر دوو برخو پرې کړ",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 425,
+    "text": "پخې پټاټې د ماشومانو دپاره پرېږده",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 426,
+    "text": "د هندوانې یوه ټوټه ما ته هم راکه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 427,
+    "text": "ګندنه په ابو سره پرېوله",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 428,
+    "text": "د غوښو ښوروا مي بیا توده کړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 429,
+    "text": "ترکاریو ته لږ کشنیز ورواچوه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 430,
+    "text": "کلکین ته نژدې یو بالښت کښېږده",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 431,
+    "text": "د کټ پر سر نالي هواره کړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 432,
+    "text": "تکیه مي د دېوال سره کښېښووله",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 433,
+    "text": "ګونۍ له برنډې دننه راواچوه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 434,
+    "text": "ټوکرۍ یې له دروازې سره ایښې ده",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 435,
+    "text": "د انګړ په کونج کښي سیوری دی",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 436,
+    "text": "د شپې باد دوړې راوړي",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 437,
+    "text": "د زینې پر سر څراغ ولګوه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 438,
+    "text": "خالي لوښي مي جلا کښېښوول",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 439,
+    "text": "پر ټغر له لندو بوټو سره مه راځه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 440,
+    "text": "بوټونه مي په برنډه کښي وچېږي",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 441,
+    "text": "ماشوم خپله خولۍ پېژني",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 442,
+    "text": "په صدرۍ کښي د قلم ځای سته",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 443,
+    "text": "لنګوټه مي د مېلمه دپاره برابره کړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 444,
+    "text": "پټو مي پر اوږه واچاوه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 445,
+    "text": "جرابي دي له بوټو سره واخله",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 446,
+    "text": "د پرتوګ بند مي شلېدلی دی",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 447,
+    "text": "پر زړې چوکۍ نوی پوښ واچوه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 448,
+    "text": "د کمیس لستوڼی لږ لنډ دی",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 449,
+    "text": "ښۍ څپلۍ تر کټ لاندي ده",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 450,
+    "text": "زردکه مي له نخودو سره پخه کړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 451,
+    "text": "له انارو څخه یوه دانه پر مځکه ولوېده",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 452,
+    "text": "د انځرو ونه سږ کال ډېره مېوه لري",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 453,
+    "text": "په باغ کښي سپین توتان پاخه دي",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 454,
+    "text": "خټکی له ډنډر څخه وپېژنه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 455,
+    "text": "بیچۍ تر پخېدو پوري پر بوټي پرېږده",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 456,
+    "text": "خورما مو له چای سره راواخیسته",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 457,
+    "text": "د جوز پوستکی کلک دی",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 458,
+    "text": "رومیان مي د سهار په یخنۍ کښي راټول کړل",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 459,
+    "text": "دوې مولۍ مي په بوجۍ کښي واچولې",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 460,
+    "text": "د بازار پر سر ګڼه ګوڼه ده",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 461,
+    "text": "ټوکر مي په متر واخیست",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 462,
+    "text": "وړې پیسې په بټوه کښي وساته",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 463,
+    "text": "دوکاندار ته د سامان لیست وښیه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 464,
+    "text": "موږ د غوښو بیه وپوښتله",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 465,
+    "text": "ترازو ته تر تللو مخکي وګوره",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 466,
+    "text": "له غرمې مخکي به منډيي ته ولاړ سو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 467,
+    "text": "دا ټوکر په دې بیه نه اخلم",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 468,
+    "text": "دوکاندار مي د پاته پیسو حساب راکړ",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 469,
+    "text": "د مال پوښ ښه ټینګ وتړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 470,
+    "text": "د کارېز اوبه تر بڼ پوري رسېږي",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 471,
+    "text": "د ویالې غاړه مي په ډبرو ټینګه کړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 472,
+    "text": "د جوارو پټی نن اوبه غواړي",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 473,
+    "text": "په کرونده کښي یوه پوله نړېدلې ده",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 474,
+    "text": "باغوان وچه څانګه پرې کړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 475,
+    "text": "پر نیالګي ډېرې اوبه مه اچوه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 476,
+    "text": "د ونو لاندي واښه راټول کړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 477,
+    "text": "سږ کال پر غنمو باران پر وخت وسو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 478,
+    "text": "د مځکي خاوره لا لنده ده",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 479,
+    "text": "د انګورو تاک دېوال ته ورمښلول سوی دی",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 480,
+    "text": "مېږه له رمې راجلا سوه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 481,
+    "text": "اوزه د انګړ له وره ووته",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 482,
+    "text": "غوا ته د واښو پلنډه کښېږده",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 483,
+    "text": "د چرګو اوبه هر سهار بدلوو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 484,
+    "text": "سپي د شپې پر لاري غپا وکړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 485,
+    "text": "د مرغانو ځاله مه خرابوه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 486,
+    "text": "مېږی د ډوډۍ وړې ذرې وړي",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 487,
+    "text": "لړم تر ډبري لاندي پټ و",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 488,
+    "text": "مار له لاري واوښت",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 489,
+    "text": "سوخندره د باغ پر دېوال ناسته وه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 490,
+    "text": "د لیک په پای کښي خپل نوم ولیکه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 491,
+    "text": "د غوښتنلیک موضوع لنډه وساته",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 492,
+    "text": "لیک مي د ریاست دفتر ته ورساوه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 493,
+    "text": "د غونډي وخت له ګډونوالو سره شریک کړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 494,
+    "text": "د راپور په پاڼه کښي نېټه ولیکه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 495,
+    "text": "د ناستي پرېکړي مي ثبت کړې",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 496,
+    "text": "د ادارې د اړیکي شمېره راولېږه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 497,
+    "text": "غوښتنه به د ریاست مقام ته وړاندي کړو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 498,
+    "text": "موږ ته د لیک کاپي راپاته سوه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 499,
+    "text": "نوم لیکنه د دغې پاڼي له لاري کېږي",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 500,
+    "text": "ښوونکي مي پر تخته مثال ولیکه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 501,
+    "text": "د کتاب درېیم مخ راواړوه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 502,
+    "text": "زده کوونکو په وار سره کتاب ولوست",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 503,
+    "text": "قلم دي په بکس کښي کښېږده",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 504,
+    "text": "د ازمویني پوښتنه په غور ولوله",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 505,
+    "text": "یو ملګري مي نوې کتابچه راوړل",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 506,
+    "text": "موږ ته نن دوه ساعته درس راکړل سو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 507,
+    "text": "هر زده‌کوونکی دي خپله لیکنه وګوري",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 508,
+    "text": "ښوونځي ته د تلو لاره لنډه ده",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 509,
+    "text": "د ټولګي په پای کښي څراغ بند کړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 510,
+    "text": "له کتابتونه مي یو زوړ کتاب راوړ",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 511,
+    "text": "د نندارتون پر مېز انځورونه پراته دي",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 512,
+    "text": "هنرمند خپل اثر په پښتو تشریح کړ",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 513,
+    "text": "ماشومانو د متلونو معناوي وپوښتلې",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 514,
+    "text": "لیکوال د خپل کتاب یوه برخه ولوستل",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 515,
+    "text": "د مجلس په پای کښي د ګډونوالو مننه وسوه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 516,
+    "text": "مېلمانه د نندارتون په دوهمه خونه کښي راغونډ سول",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 517,
+    "text": "د موزیم زړې نسخې په ښیښه کښي خوندي دي",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 518,
+    "text": "سازنده تر سندري مخکي خپل ساز عیار کړ",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 519,
+    "text": "د کتاب پر پوښ د لیکوال نوم ښکاري",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 520,
+    "text": "د سفر دپاره توښه له مخکي برابره کړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 521,
+    "text": "له تمځایه تر کلي پوري مو پلي تګ وکړ",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 522,
+    "text": "د موټر بتۍ مي د شپې وازمویلې",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 523,
+    "text": "د باران له امله څړک لوند دی",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 524,
+    "text": "پر تنګه لار کرار ځه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 525,
+    "text": "سایکل مي د وره دننه درولی دی",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 526,
+    "text": "په لاره کښي له ملګري سره مخ سوم",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 527,
+    "text": "د موټر کلي مي په جېب کښي پاته سوه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 528,
+    "text": "د پله پر سر مو لږ دمه وکړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 529,
+    "text": "تر ماښام مخکي به کور ته ورسېږو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 530,
+    "text": "په سهار کښي هوا لږ سړه وه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 531,
+    "text": "له څلورنۍ راهیسي باد لګېږي",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 532,
+    "text": "ماښام ته ښايي باران وسي",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 533,
+    "text": "سپرلی په باغ کښي نمانځو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 534,
+    "text": "غرمه مي د وني په سیوري کښي تېره کړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 535,
+    "text": "د واوري تر اورېدو وروسته لار بنده سوه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 536,
+    "text": "د شنې غونډۍ پر سر وریځ ولاړه وه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 537,
+    "text": "د تېري شپې باران ځیني لاري بندي کړې",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 538,
+    "text": "لمر د غرونو شا ته ولوېدی",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 539,
+    "text": "د اوړي په تودو شپو کښي پر بام کښېنو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 540,
+    "text": "ډاکټر مي د لاس پټۍ بدله کړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 541,
+    "text": "د دوا وخت په کاغذ ولیکه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 542,
+    "text": "ماشوم له خوبه روغ جوړ راکښېناست",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 543,
+    "text": "زړه مي د هغه پر حال خوږ سو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 544,
+    "text": "سر مي له ستړیا دردېږي",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 545,
+    "text": "له لږ دمې وروسته به بیا ولاړ سو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 546,
+    "text": "د پښې نوک مي مات سوی دی",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 547,
+    "text": "د سترګي درد تر ماښامه کم سو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 548,
+    "text": "مړوند مي په کار کښي ژوبل سو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 549,
+    "text": "پښې مي په یخو اوبو پرېولې",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 550,
+    "text": "د اکا زوی مي پرون راورسېدی",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 551,
+    "text": "خورځي ته د کور لاره وښیه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 552,
+    "text": "خوریی مي نن د کور په کار کښي مرسته وکړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 553,
+    "text": "له عمې سره مي د ماښام د چای دوې پیالې وڅښلې",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 554,
+    "text": "مشر ورور مي تر ما وړاندي راووت",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 555,
+    "text": "د کور د کوچنیانو دپاره کتابونه راوړو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 556,
+    "text": "تاسو دواړه دلته راسئ",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 557,
+    "text": "ماشوم ته ورو خبري وکړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 558,
+    "text": "نیکه مي د کلي پخوانۍ کیسه کول",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 559,
+    "text": "کوچنۍ خور مي د مېلمنو هرکلی وکړ",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 560,
+    "text": "له یونه وروسته به کار پیل کړو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 561,
+    "text": "تاسو چي تیار سوئ باره به موږ روان سو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 562,
+    "text": "بالا زه د چای دپاره نه درېږم",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 563,
+    "text": "د بګړۍ ول دي لږ سم کړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 564,
+    "text": "سبا به د رود غاړي ته ورسو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 565,
+    "text": "د بېلتون وخت ژر تېر نه سو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 566,
+    "text": "بارايي د کلي پر سر باد لګېدی",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 567,
+    "text": "بړستن مي د ژمي دپاره وساته",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 568,
+    "text": "دوړدوړکی د کروندي پر سر پورته سو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 569,
+    "text": "د دریاب غاړه مو ماښام ولیده",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 570,
+    "text": "پیغام مي ملګري ته واستاوه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 571,
+    "text": "د دې کتاب نوم راته ولیکه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 572,
+    "text": "د عکس لاندي یې نېټه ورزیاته کړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 573,
+    "text": "په متن کښي بېځایه فاصله لیرې کړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 574,
+    "text": "زه د پای ټکي ته منتظر یم",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 575,
+    "text": "خپل ږغ مي بیا واورېدی",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 576,
+    "text": "د پاڼي سر ته په یوه ټک ورسه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 577,
+    "text": "دا جمله مي په خپله لیکلې ده",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 578,
+    "text": "لاسوند مي په بل نوم خوندي کړ",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 579,
+    "text": "د لیکلو ځای ته له پاسه وګوره",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 580,
+    "text": "تر څو چي راورسېږې زه دلته یم",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 581,
+    "text": "ستا خبره مي په غور واورېدل",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 582,
+    "text": "سبا به دا موضوع بیا وڅېړو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 583,
+    "text": "پر دغه کار یوه ورځ لګېږي",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 584,
+    "text": "د لویانو وینا تر پایه واوره",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 585,
+    "text": "په بیړه کښي پرېکړه مه کوه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 586,
+    "text": "هر زده کوونکی په خپل وار خبري کوي",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 587,
+    "text": "موږ پر خپله لار روان یو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 588,
+    "text": "تر تګ مخکي د مشر اجازه واخله",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 589,
+    "text": "د خبرو تر منځ لږ دمه وکړه",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 590,
+    "text": "ما هغه په نژدې کوڅه کښي ولیدی",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 591,
+    "text": "د توري تیږي شا ته څوک ولاړ دی؟",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 592,
+    "text": "ماشومان په رڼا کښي لوبي کوي",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 593,
+    "text": "ښه خبر مي له ملګري واورېدی",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 594,
+    "text": "نوی پُل د کلي لاره لنډوي",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 595,
+    "text": "په وړوکي کار هم ښه ګټه کېږي",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 596,
+    "text": "د لوښي پر څنډه درز سوی دی",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 597,
+    "text": "کله چي وخت لرې دا کتاب ولوله",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 598,
+    "text": "د پرون لیک مي نن پیدا کړ",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 599,
+    "text": "نور کارونه به په خپل وار ترسره کوو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 600,
+    "text": "ته د برنډې له سره څه ګورې؟",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 601,
+    "text": "باغوان د وني وچي پاڼي ګوري",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 602,
+    "text": "د مېلمنو نومونه مي په یاد دي",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 603,
+    "text": "یوه وړه هګۍ په ټوکرۍ کښي ده",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 604,
+    "text": "ته د لاري سر ته ولاړ یې",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 605,
+    "text": "تاسو خپل حسابونه په دقت وګورئ",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 606,
+    "text": "یو سړی له موږ سره په لار کښي یو ځای سو",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 607,
+    "text": "په خونه کښي درې وړې کړکۍ دي",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 608,
+    "text": "د سترګو پټولو سره ستونزه نه حل کېږي",
+    "category": "dictionary_sentence"
+  },
+  {
+    "id": 609,
+    "text": "که ناوخته سو، خبر راکړه",
+    "category": "dictionary_sentence"
+  }
+]
