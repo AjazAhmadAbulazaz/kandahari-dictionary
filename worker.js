@@ -1,3 +1,4 @@
+import { handleMCP } from "./mcp.js";
 
 const BASE = "https://dictionary.abulazaz.com";
 
@@ -59,6 +60,11 @@ const spec = {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.pathname === "/mcp" ||
+    url.pathname === "/.well-known/mcp/server-card.json") {
+  return handleMCP(request, env);
+}
+
     const accept = request.headers.get("Accept") || "";
 
     if (url.pathname === "/.well-known/api-catalog") {
