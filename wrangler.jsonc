@@ -1,5 +1,11 @@
+
 {
   "name": "kandahari-dictionary",
+  "main": "worker.js",
   "compatibility_date": "2026-12-28",
-  "assets": { "directory": "./" }
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  }
 }
